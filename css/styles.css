@@ -60,4 +60,20 @@ section[id] {
   border-radius: 50%;
   background: var(--bs-primary);
   border: 2px solid var(--bs-body-bg);
+}
+
+.bg-front span {
+  background-color: #449e7f !important;
+}
+
+.bg-back span {
+  background-color: #1588a2 !important;
+}
+
+.bg-db span {
+  background-color: #a68d40 !important;
+}
+
+.bg-tools span {
+  background-color: #c77f52 !important;
 }/*# sourceMappingURL=styles.css.map */
