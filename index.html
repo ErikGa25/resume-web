@@ -15,7 +15,7 @@
 
 <body data-bs-spy="scroll" data-bs-target="#menu" data-bs-root-margin="-40% 0px -55% 0px" tabindex="0">
     <!-- ************ NAVBAR ************ -->
-    <nav class="navbar navbar-expand-lg bg-body border-bottom sticky-top">
+    <nav class="navbar navbar-expand-lg bg-body border-bottom sticky-top nav-cl">
         <div class="container">
             <a class="navbar-brand fw-bold" href="#inicio">
                 <svg xmlns="http://w3.org" width="35" height="35" viewBox="0 0 32 32" fill="none" stroke="#72A4A6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -33,10 +33,10 @@
 
             <div class="collapse navbar-collapse" id="menu">
                 <ul class="navbar-nav mx-lg-auto mb-2 mb-lg-0">
-                    <li class="nav-item px-2"><a class="nav-link" href="#inicio">Inicio</a></li>
-                    <li class="nav-item px-2"><a class="nav-link" href="#proyectos">Proyectos</a></li>
-                    <li class="nav-item px-2"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
-                    <li class="nav-item px-2"><a class="nav-link" href="#tecnologias">Tecnologías</a></li>
+                    <li class="nav-item px-2 nav-options"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item px-2 nav-options"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+                    <li class="nav-item px-2 nav-options"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+                    <li class="nav-item px-2 nav-options"><a class="nav-link" href="#tecnologias">Tecnologías</a></li>
                 </ul>
                 <!--<div class="d-flex align-items-center gap-2">
                     <button id="themeToggle" class="btn btn-outline-secondary" type="button" aria-label="Cambiar tema" title="Cambiar tema">
@@ -56,9 +56,6 @@
                         <p class="text-primary fw-semibold mb-2">Hola, soy Erik Garcia</p>
                         <h3 class="display-6 fw-bold mb-3">Desarrollo soluciones web funcionales y eficientes.</h3>
                         <p class="lead text-body-secondary mb-4">Soy desarrollador web enfocado en la construcción, evolución y mantenimiento de aplicaciones web. Trabajo con tecnologías frontend y backend para desarrollar funcionalidades, integrar servicios y resolver problemas técnicos.</p>
-                        <div class="d-flex flex-wrap gap-2 mb-4">
-                            <a href="#proyectos" class="btn btn-primary btn-lg">Ver proyectos</a>
-                        </div>
                         <div class="d-flex gap-3 fs-4">
                             <a href="https://github.com/ErikGa25" target="_blank" rel="noopener noreferrer" class="link-secondary" aria-label="GitHub"><i class="bi bi-github"></i></a>
                             <a href="#" target="_blank" rel="noopener noreferrer" class="link-secondary" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
@@ -66,7 +63,7 @@
                     </div>
 
                     <div class="col-lg-5 order-1 order-lg-2 text-center">
-                        <div class="avatar mx-auto bg-primary-subtle text-primary-emphasis">AR</div>
+                        <div class="avatar mx-auto bg-primary-subtle text-primary-emphasis"><img src="images/avatar.png" alt="EG"></div>
                     </div>
                 </div>
             </div>
@@ -95,8 +92,8 @@
                                     <span class="badge text-bg-secondary">Bootstrap</span>
                                     <span class="badge text-bg-secondary">MySQL</span>
                                 </div>
-                                <div class="mt-auto d-flex gap-2">
-                                    <a href="#" class="btn btn-sm btn-primary">Ver demo</a>
+                                <div class="d-grid gap-2">
+                                    <a href="#" class="btn btn-sm btn-primary btn-ver">Ver</a>
                                 </div>
                             </div>
                         </article>
@@ -117,8 +114,8 @@
                                     <span class="badge text-bg-secondary">Materialize</span>
                                     <span class="badge text-bg-secondary">Node.js</span>
                                 </div>
-                                <div class="mt-auto d-flex gap-2">
-                                    <a href="#" class="btn btn-sm btn-primary">Ver demo</a>
+                                <div class="d-grid gap-2">
+                                    <a href="#" class="btn btn-sm btn-primary btn-ver">Ver</a>
                                 </div>
                             </div>
                         </article>
@@ -140,8 +137,8 @@
                                     <span class="badge text-bg-secondary">CSS3</span>
                                     <span class="badge text-bg-secondary">HTML</span>
                                 </div>
-                                <div class="mt-auto d-flex gap-2">
-                                    <a href="#" class="btn btn-sm btn-primary">Ver demo</a>
+                                <div class="d-grid gap-2">
+                                    <a href="#" class="btn btn-sm btn-primary btn-ver">Ver</a>
                                 </div>
                             </div>
                         </article>
@@ -180,13 +177,13 @@
                     <!-- Sobre mí -->
                     <div class="col-lg-5">
                         <h2 class="fw-bold mb-4">Sobre mí</h2>
-                        <p class="text-body-secondary">Soy desarrollador web con experiencia en el desarrollo, mantenimiento y evolución de aplicaciones web. A lo largo de mi trayectoria he participado en proyectos que involucran la construcción de interfaces, implementación de funcionalidades, integración de servicios y procesamiento de información.</p>
+                        <p class="text-body-secondary text-description">Soy desarrollador web con experiencia en el desarrollo, mantenimiento y evolución de aplicaciones web. A lo largo de mi trayectoria he participado en proyectos que involucran la construcción de interfaces, implementación de funcionalidades, integración de servicios y procesamiento de información.</p>
 
-                        <p class="text-body-secondary">Me interesa crear soluciones que no solamente cumplan con los requerimientos funcionales, sino que también tengan una estructura organizada, sean fáciles de mantener y ofrezcan una buena experiencia de usuario.</p>
+                        <p class="text-body-secondary text-description">Me interesa crear soluciones que no solamente cumplan con los requerimientos funcionales, sino que también tengan una estructura organizada, sean fáciles de mantener y ofrezcan una buena experiencia de usuario.</p>
                         <ul class="list-unstyled text-body-secondary mb-4">
                             <li class="mb-2"><i class="bi bi-geo-alt text-primary me-2"></i>Estado de México, México
                             </li>
-                            <li class="mb-2"><i class="bi bi-mortarboard text-primary me-2"></i>Licenciatura en Informática</li>
+                            <li class="mb-2"><i class="bi bi-mortarboard text-primary me-2"></i>Licenciatura en Informática (UNAM)</li>
                         </ul>
                         <div class="row text-center g-2">
                             <div class="col-4">
@@ -210,9 +207,18 @@
                         <div class="timeline">
                             <div class="timeline-item">
                                 <h3 class="h5 mb-1">Desarrollador web.</h3>
-                                <p class="text-primary mb-1">Nube Digital · 2023 – Actualidad</p>
-                                <p class="text-body-secondary mb-0">Lidero el desarrollo de una plataforma SaaS, mejoré
-                                    el tiempo de carga en un 40 % y mentoro a dos desarrolladores junior.</p>
+                                <p class="text-primary mb-1">Dirección General de Repositorios Universitarios (UNAM) · 2023 – Actualidad</p>
+                                <p class="text-body-secondary text-description">Participación en el desarrollo, mantenimiento y mejora continua de aplicaciones web, trabajando tanto en el frontend como en el backend. Enfocado en la implementación de funcionalidades, integración de servicios y optimización de interfaces.</p>
+                                <p class="text-body-secondary ">Responsabilidades y actividades:</p>
+                                <ul class="text-body-secondary text-description">
+                                    <li>Desarrollo frontend: Construcción de interfaces web responsivas utilizando HTML5, CSS3, Sass y JavaScript.</li>
+                                    <li>Desarrollo backend: Implementación y mantenimiento de módulos y funcionalidades del lado del servidor con Node.js.</li>
+                                    <li>Integración de servicios: Consumo de APIs REST y procesamiento de información para su presentación en interfaces web.</li>
+                                    <li>Gestión de información: Integración y configuración de DataTables para la visualización, organización y gestión de datos.</li>
+                                    <li>Desarrollo con WordPress: Mantenimiento y personalización de templates mediante HTML, CSS y JavaScript, así como gestión de contenido multimedia.</li>
+                                    <li>Control de versiones: Gestión de código fuente mediante Git y Bitbucket.</li>
+                                    <li>Mantenimiento de aplicaciones: Corrección de errores, implementación de mejoras y evolución de funcionalidades existentes.</li>
+                                </ul>
                             </div>
                         </div>
                     </div>
