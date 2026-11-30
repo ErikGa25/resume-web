@@ -16,8 +16,17 @@
 .project-thumb {
     height: 140px;
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     justify-content: center;
     font-size: 3rem;
     border-radius: var(--bs-card-inner-border-radius) var(--bs-card-inner-border-radius) 0 0;
+    overflow: hidden;
+}
+
+.project-thumb img {
+    width: 100%;
+}
+
+.text-size {
+    font-size: 14px;
 }

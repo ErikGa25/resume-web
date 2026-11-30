@@ -8,12 +8,18 @@ section[id] {
 }
 
 .nav-cl {
+  background-color: #fdfdfd !important;
   border-bottom-color: #aee5e7 !important;
 }
 
 .nav-options:hover {
   background-color: #e1f4ee;
   border-radius: 0.5em;
+}
+
+.text-information {
+  color: #a68d40 !important;
+  font-weight: bold;
 }
 
 /* Hero: avatar / foto */
@@ -40,6 +46,28 @@ section[id] {
   width: 100%;
 }
 
+.btn-top {
+  background-color: #a68d40;
+  border-color: transparent;
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  width: 3rem;
+  height: 3rem;
+  padding: 0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  z-index: 1030;
+}
+
+.btn-top:hover {
+  background-color: #947e3a;
+  border-color: transparent;
+}
+
 .bg-color-p {
   background-color: #dbedff !important;
 }
@@ -58,10 +86,19 @@ section[id] {
 .project-thumb {
   height: 140px;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: center;
   font-size: 3rem;
   border-radius: var(--bs-card-inner-border-radius) var(--bs-card-inner-border-radius) 0 0;
+  overflow: hidden;
+}
+
+.project-thumb img {
+  width: 100%;
+}
+
+.text-size {
+  font-size: 14px;
 }
 
 .text-description {
